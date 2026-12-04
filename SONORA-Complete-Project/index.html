@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100d2a">
+  <title>SONORA — The Living Music Universe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <div class="nebula nebula-one"></div><div class="nebula nebula-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" data-page="home"><span class="brand-mark">✦</span> SONORA</a>
+    <nav class="main-nav">
+      <button class="nav-link active" data-page="home">Home</button>
+      <button class="nav-link" data-page="galaxy">Galaxy</button>
+      <button class="nav-link" data-page="songverse">SongVerse</button>
+      <button class="nav-link" data-page="beatcraft">BeatCraft</button>
+      <button class="nav-link" data-page="quests">Quests</button>
+    </nav>
+    <div class="profile-pill"><span class="avatar">✧</span><span id="levelLabel">Level 1</span><span class="xp-mini" id="xpLabel">0 XP</span></div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+  </header>
+
+  <main>
+    <section class="page active" id="home">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse-dot"></span> YOUR MUSIC ADVENTURE STARTS HERE</div>
+          <h1>Every beat opens<br><span class="gradient-text">a new universe.</span></h1>
+          <p class="hero-text">Explore magical music worlds, discover new sounds, complete rhythm quests and create your own living visual universe.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-page="galaxy">Explore the Galaxy <span>↗</span></button>
+            <button class="btn btn-ghost" data-page="songverse">Enter SongVerse <span>♫</span></button>
+          </div>
+          <div class="hero-stats">
+            <div><strong id="homeXp">0</strong><span>XP collected</span></div>
+            <div><strong id="homeWorlds">0/5</strong><span>Worlds explored</span></div>
+            <div><strong id="homeQuests">0/5</strong><span>Quests complete</span></div>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+          <div class="planet planet-main"><span>♫</span></div>
+          <div class="planet planet-small p-one"></div><div class="planet planet-small p-two"></div>
+          <div class="floating-island island-a"><span>✧</span></div>
+          <div class="floating-island island-b"><span>♪</span></div>
+          <div class="sparkle s1">✦</div><div class="sparkle s2">✧</div><div class="sparkle s3">✦</div>
+          <div class="art-caption"><span class="caption-line"></span> THE MELODY GALAXY <span class="caption-line"></span></div>
+        </div>
+      </div>
+      <div class="section-heading"><div><div class="eyebrow">YOUR JOURNEY</div><h2>Five levels. One musical universe.</h2></div><span class="muted">Start simple · Grow your skills</span></div>
+      <div class="level-track" id="levelTrack"></div>
+      <div class="feature-grid">
+        <article class="feature-card feature-purple" data-page="galaxy"><div class="feature-icon">☄</div><h3>Explore worlds</h3><p>Travel through five music realms and discover their unique sounds.</p><span class="card-link">Explore Galaxy ↗</span></article>
+        <article class="feature-card feature-blue" data-page="songverse"><div class="feature-icon">♫</div><h3>See the sound</h3><p>Turn your own music into a colourful, animated universe.</p><span class="card-link">Open SongVerse ↗</span></article>
+        <article class="feature-card feature-pink" data-page="beatcraft"><div class="feature-icon">✧</div><h3>Create your style</h3><p>Choose colours, shapes and motion to make a visualizer your own.</p><span class="card-link">Open BeatCraft ↗</span></article>
+      </div>
+    </section>
+
+    <section class="page" id="galaxy">
+      <div class="page-heading"><div class="eyebrow">WORLD MAP</div><h1>Choose your <span class="gradient-text">music realm.</span></h1><p>Every island has a sound, a challenge and a little surprise.</p></div>
+      <div class="galaxy-layout">
+        <div class="galaxy-map" id="galaxyMap">
+          <div class="map-stars"></div>
+          <div class="map-orbit"></div>
+          <button class="world-island world-1 unlocked" data-world="0"><span class="island-art art-pop">♫</span><b>Pop Planet</b><small>Level 1 · Easy</small></button>
+          <button class="world-island world-2 locked" data-world="1"><span class="island-art art-classical">❋</span><b>Classical Clouds</b><small>Level 2 · Easy</small></button>
+          <button class="world-island world-3 locked" data-world="2"><span class="island-art art-rock">⚡</span><b>Rock Ridge</b><small>Level 3 · Medium</small></button>
+          <button class="world-island world-4 locked" data-world="3"><span class="island-art art-electro">✦</span><b>Neon Nebula</b><small>Level 4 · Medium</small></button>
+          <button class="world-island world-5 locked" data-world="4"><span class="island-art art-fusion">☯</span><b>Fusion Kingdom</b><small>Level 5 · Challenge</small></button>
+          <div class="map-center"><div class="center-planet">SONORA</div><small>THE SOUND CORE</small></div>
+        </div>
+        <aside class="world-panel" id="worldPanel">
+          <div class="panel-kicker">YOUR NEXT DESTINATION</div><div class="world-panel-icon">♫</div>
+          <h2>Pop Planet</h2><p>Welcome, explorer! Your first world is ready. Discover bright melodies and earn your first stars.</p>
+          <div class="world-detail"><span>Difficulty</span><b>Beginner</b></div><div class="world-detail"><span>Reward</span><b>100 XP</b></div>
+          <button class="btn btn-primary full" id="exploreWorld">Explore this world ↗</button>
+          <p class="tiny-note">Complete each level quest to unlock the next island.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="page" id="songverse">
+      <div class="page-heading"><div class="eyebrow">AUDIO REACTIVE EXPERIENCE</div><h1>Your song, your <span class="gradient-text">universe.</span></h1><p>Upload an audio file and watch the world move with its sound.</p></div>
+      <div class="song-layout">
+        <div class="visualizer-card">
+          <div class="visualizer-top"><span class="live-tag"><i></i> LIVE VISUALIZER</span><span id="visualModeLabel">Cosmic bloom</span></div>
+          <canvas id="visualizer" width="900" height="520"></canvas>
+          <div class="visualizer-bottom"><span id="trackName">No song selected</span><span id="audioStatus">Waiting for music ✦</span></div>
+        </div>
+        <div class="player-panel">
+          <div class="panel-kicker">YOUR MUSIC PLAYER</div>
+          <div class="album-art"><div class="album-orbit"></div><span>♫</span><i>✦</i></div>
+          <h2 id="songTitle">Choose a song</h2><p id="songSubtitle">Your soundtrack goes here</p>
+          <label class="upload-btn">＋ Upload audio <input type="file" id="audioFile" accept="audio/*"></label>
+          <audio id="audio" controls></audio>
+          <div class="player-tip">Tip: Press play after uploading. The visual universe reacts to the music's bass, mids and treble.</div>
+          <button class="btn btn-primary full" id="songQuest">Complete listening quest +50 XP</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="beatcraft">
+      <div class="page-heading"><div class="eyebrow">YOUR CREATIVE STUDIO</div><h1>Make the sound <span class="gradient-text">look like you.</span></h1><p>Experiment with visual styles. Your changes update the preview instantly.</p></div>
+      <div class="studio-layout">
+        <div class="studio-preview"><div class="studio-label">LIVE PREVIEW <span>✦</span></div><canvas id="studioCanvas" width="900" height="520"></canvas><div class="preview-caption">YOUR PERSONAL MUSIC UNIVERSE</div></div>
+        <div class="studio-controls">
+          <div class="control-group"><label>Visual style</label><div class="style-options"><button class="style-choice selected" data-style="orbs">✧ Cosmic orbs</button><button class="style-choice" data-style="rings">◎ Beat rings</button><button class="style-choice" data-style="stars">✦ Star shower</button></div></div>
+          <div class="control-group"><label>Colour atmosphere</label><div class="swatches"><button class="swatch selected" data-color="#a78bfa" style="--swatch:#a78bfa"></button><button class="swatch" data-color="#63d5ff" style="--swatch:#63d5ff"></button><button class="swatch" data-color="#ff8dc7" style="--swatch:#ff8dc7"></button><button class="swatch" data-color="#7ee7c4" style="--swatch:#7ee7c4"></button><button class="swatch" data-color="#ffd27d" style="--swatch:#ffd27d"></button></div></div>
+          <div class="control-group"><label for="motionRange">Animation speed <span id="motionValue">5</span></label><input id="motionRange" type="range" min="1" max="10" value="5"></div>
+          <div class="control-group"><label for="particleRange">Particle amount <span id="particleValue">60</span></label><input id="particleRange" type="range" min="20" max="120" value="60"></div>
+          <button class="btn btn-primary full" id="saveStyle">Save my visual style ✓</button><p class="tiny-note" id="saveMessage">Your style is saved in this browser.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="quests">
+      <div class="page-heading"><div class="eyebrow">ADVENTURER'S JOURNAL</div><h1>Small steps, <span class="gradient-text">big discoveries.</span></h1><p>Complete quests to earn XP and unlock new music worlds.</p></div>
+      <div class="quest-summary"><div><span class="summary-icon">✦</span><div><strong id="questXp">0 XP</strong><small>Total experience</small></div></div><div><span class="summary-icon">♛</span><div><strong id="questLevel">Level 1</strong><small>Current level</small></div></div><div><span class="summary-icon">☆</span><div><strong id="questDone">0 / 5</strong><small>Quests completed</small></div></div></div>
+      <div class="quest-list" id="questList"></div>
+      <div class="level-guide"><h3>✧ Your five-level adventure</h3><div id="levelGuide"></div></div>
+    </section>
+  </main>
+  <footer><span class="brand small-brand">✦ SONORA</span><span>Don't just listen. Explore, play and create.</span><span>Made for music explorers ♡</span></footer>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
